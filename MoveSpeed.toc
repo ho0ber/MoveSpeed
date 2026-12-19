@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: MoveSpeed
+## Notes: Shows your current movement speed over your maximum speed, in small text under the player mana bar.
+## IconTexture: Interface\Icons\Ability_Rogue_Sprint
+## Version: 0.1.0
+
+MoveSpeed.lua
